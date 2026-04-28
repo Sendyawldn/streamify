@@ -1,0 +1,15 @@
+const mongoose = require('mongoose');
+const config = require('../config/config');
+const app = require('../app');
+
+mongoose.Promise = global.Promise;
+mongoose.connect(config.mongoUri)
+.then(() => console.log('MongoDB successfully connected...'))
+.catch(err => console.log(`Error connecting to MongoDB: ${err}`));
+
+app.listen(config.port, (err) => {
+  if (err) {
+    console.log(err);
+  }
+  console.info('Server started on port %s.', config.port);
+});

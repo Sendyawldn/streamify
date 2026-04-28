@@ -1,0 +1,2 @@
+# This file ensures the media-uploads directory is tracked by git
+# even though the contents are ignored

@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Build outputs
+/build
+/dist
+client/build/
+
+# IDE and Editor
+.vscode/
+.idea/
+.cursor/
+.zed/
+*.swp
+*.swo
+*~
+
+# Testing
+.coverage
+.pytest_cache
+__pycache__/
+
+# Agent/Copilot related (development-only)
+.agent-context/
+.agents/
+.agentic-backup/
+.agent-instructions.md
+.agent-override.md
+.instructions.md
+.windsurfrules
+.clauderc
+.gemini/
+AGENTS.md
+scripts/mcp-server.mjs
+
+# Design files (development-only)
+docs/design-intent.json
+
+# Media uploads directory (keep structure, ignore content)
+media-uploads/*
+!media-uploads/.gitkeep
+
+# Docker overrides
+docker-compose.override.yml
