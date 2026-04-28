@@ -4,7 +4,7 @@ Get the Streamify video streaming app running in minutes!
 
 ## Option 1: Quick Start with Docker (Recommended for Testing)
 
-### Prerequisites
+### Local Prerequisites
 
 - Docker and Docker Compose installed
 
@@ -95,7 +95,7 @@ npm start
 
 ### 1. Create a User Account
 
-- Go to http://localhost:3000
+- Go to [http://localhost:3000](http://localhost:3000)
 - Click "Sign Up"
 - Enter name, email, and password
 - Click "Submit"
@@ -204,7 +204,7 @@ For Docker: Already configured in `docker-compose.yml`
 
 For Local Development: Create `.env` file
 
-```
+```ini
 NODE_ENV=development
 PORT=5000
 MONGODB_URI=mongodb://localhost:27017/streamify
@@ -226,7 +226,7 @@ See the full README.md for:
 
 ## Quick Links
 
-- 📺 Frontend: http://localhost:3000
-- 🔌 Backend API: http://localhost:5000
+- 📺 Frontend: [http://localhost:3000](http://localhost:3000)
+- 🔌 Backend API: [http://localhost:5000](http://localhost:5000)
 - 📊 MongoDB: localhost:27017
 - 📖 Full Docs: See README.md

@@ -218,7 +218,7 @@ All components of the Streamify video streaming web application have been implem
 - [x] Form styling and buttons
 - [x] Card-based layouts
 
-### Configuration Files
+### Configuration Files Summary
 
 - [x] `client/package.json` - React dependencies and proxy
 - [x] `package.json` - Backend dependencies and scripts

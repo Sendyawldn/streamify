@@ -21,7 +21,7 @@ A full-stack MERN (MongoDB, Express, React, Node.js) video streaming web applica
 
 ## Project Structure
 
-```
+```text
 streamify/
 ├── app.js                       # Express app setup
 ├── bin/www                      # Server entry point
@@ -58,7 +58,7 @@ streamify/
 
 ## Features
 
-### Authentication
+### JWT Authentication
 
 - User registration and login
 - JWT-based authentication
@@ -249,7 +249,7 @@ User passwords are:
 - Never stored in plain text
 - Encrypted using salt before storage
 
-### JWT Authentication
+### JWT Token Handling
 
 - Token issued on successful signin
 - Token stored in browser localStorage
@@ -268,7 +268,7 @@ MongoDB errors are caught and transformed into user-friendly messages:
 
 ### Backend (.env)
 
-```
+```ini
 NODE_ENV=development          # development or production
 PORT=5000                     # Server port
 MONGODB_URI=mongodb://...     # MongoDB connection string

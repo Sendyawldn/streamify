@@ -8,12 +8,12 @@
 - [ ] Connection string correct in config
 - [ ] Database `streamify` is created
 
-### Dependencies
+### Backend Dependencies
 
 - [ ] All npm packages installed: `npm install`
 - [ ] Node.js version v14+ installed
 
-### Configuration
+### Frontend Configuration
 
 - [ ] `.env` file created from `.env.example`
 - [ ] `JWT_SECRET` is set (change from default in production!)
@@ -107,8 +107,8 @@ docker-compose up
 
 ### Connectivity
 
-- [ ] Frontend accessible: http://localhost:3000
-- [ ] Backend accessible: http://localhost:5000
+- [ ] Frontend accessible: [http://localhost:3000](http://localhost:3000)
+- [ ] Backend accessible: [http://localhost:5000](http://localhost:5000)
 - [ ] MongoDB accessible: mongodb://localhost:27017
 
 ### Volumes
@@ -121,7 +121,7 @@ docker-compose up
 
 ## ✅ Feature Testing
 
-### Authentication
+### Authentication Security
 
 - [ ] Signup works (create new account)
 - [ ] Signin works (login with credentials)
